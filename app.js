@@ -56,12 +56,8 @@ const ORGANISATIONS = [
 const CERTIFICATES = [
     ["Kumon Math Completer, 2019", "assets/kumonm.jpeg"],
     ["Kumon English Completer, 2019", "assets/kumone.jpeg"],
-    ["ABRSM Grade 4 Theory, Distiction", "assets/ABRSM.jpg"],
     ["1st Rank Student, 2th Grade", "assets/kls2.jpeg"],
     ["1st Rank Student, 4th Grade", "assets/kls4.jpeg"],
-    ["Mitra Keluarga Drawing Competition 2017, 5th runner-up", "assets/mitra.jpeg"],
-    ["Science Poster Competition 2017", "assets/sains.jpeg"],
-    ["Indonesian Children's Painting Competition in JaBoDeTaBek for 19th Indonesian-Japanese Children's Painting Exhibition, 2nd place", "assets/japangf.jpeg"],
 ];
 
 const $ = selector => document.querySelector(selector);
