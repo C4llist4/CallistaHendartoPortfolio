@@ -50,6 +50,7 @@ const ORGANISATIONS = [
     ["PSKG Model United Nation 2025", "assets/PSKG.jpg"],
     ["2026 Language Study Program for Compatriot Youth", "assets/Summercamp.jpg"],
     ["LIDAR Workshop (Light Detection and Ranging)", "assets/Lidar.jpg"],
+    ["IPEKA Student Council Summit", "assets/IICS,jpeg"]
 ];
 
 
