@@ -46,8 +46,6 @@ const ORGANISATIONS = [
     ["Chairman of INFLAMÄ", "assets/INFLAMA.jpg"],
     ["Student Council President", "assets/OSISSERTIF.jpeg"],
     ["REGROVVE Design Division", "assets/REGROVVE.jpeg"],
-    ["Canisius College Model United Nation 2025", "assets/CCMUN.jpg"],
-    ["PSKG Model United Nation 2025", "assets/PSKG.jpg"],
     ["2026 Language Study Program for Compatriot Youth", "assets/Summercamp.jpg"],
     ["LIDAR Workshop (Light Detection and Ranging)", "assets/Lidar.jpg"],
     ["IPEKA Student Council Summit", "assets/IICS,jpeg"]
@@ -59,6 +57,8 @@ const CERTIFICATES = [
     ["Kumon English Completer, 2019", "assets/kumone.jpeg"],
     ["1st Rank Student, 2th Grade", "assets/kls2.jpeg"],
     ["1st Rank Student, 4th Grade", "assets/kls4.jpeg"],
+    ["Canisius College Model United Nation 2025", "assets/CCMUN.jpg"],
+    ["PSKG Model United Nation 2025", "assets/PSKG.jpg"],
 ];
 
 const $ = selector => document.querySelector(selector);
